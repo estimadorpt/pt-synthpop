@@ -1,6 +1,6 @@
 # Data licence
 
-The generated release **População Sintética de Portugal v1.0.3** is made
+The generated release **População Sintética de Portugal v1.2.0** is made
 available by estimador.pt under Creative Commons Attribution-NonCommercial 4.0
 International (CC BY-NC 4.0):
 https://creativecommons.org/licenses/by-nc/4.0/

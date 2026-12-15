@@ -3,4 +3,4 @@ Fonte: Instituto Nacional de Estatística, IP – Portugal (Recenseamento Geral 
 Source: Instituto Nacional de Estatística, IP – Portugal (2021 Population and Housing Census; reference period: 2021). Modified information: this is a synthetic population produced by estimador.pt from the Census 2021 published marginals and Public Use File (FUP), INE information reused under the CC BY 4.0 licence; it is not official INE microdata and INE is not responsible for its content. The synthetic population is published by estimador.pt under the CC BY-NC 4.0 licence (Attribution-NonCommercial 4.0 International).
 
 Citar como / Cite as:
-estimador.pt, População Sintética de Portugal v1.0.3 (2026), CC BY-NC 4.0.
+estimador.pt, População Sintética de Portugal v1.2.0 (2026), CC BY-NC 4.0.
